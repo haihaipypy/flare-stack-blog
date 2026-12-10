@@ -31,3 +31,5 @@ docs/superpowers/
 .scratch/cf-stats-review/
 .scratch/up13/
 .scratch/upstream-*/
+# 旧版面向部署者的 README 归档，现 README 为站点介绍
+.scratch/readme-archive/
