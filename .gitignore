@@ -21,15 +21,19 @@ docs/superpowers/
 .cache/
 *.tsbuildinfo
 .fallow
-.workbuddy/
-# agent local state
+# agent 本地状态
 .omo/
 .opencode-lark/
+# agent 本地配置与记忆：opencode.json 只为加载 .opencode/memory.md，两者都不进仓库
+.opencode/
+opencode.json
 # 工具删除文件时的本地回收站
 .Trash-*/
 # 上游代码调研素材（本地临时，不参与版本控制）
 .scratch/cf-stats-review/
 .scratch/up13/
 .scratch/upstream-*/
+# 旧工具（WorkBuddy）记忆与业务文档归档，结论已并入根目录 AGENTS.md
+.scratch/workbuddy-archive/
 # 旧版面向部署者的 README 归档，现 README 为站点介绍
 .scratch/readme-archive/

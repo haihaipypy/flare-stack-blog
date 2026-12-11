@@ -44,8 +44,17 @@
 ## 界面
 
 <div align="center">
-  <img src="docs/assets/home.png" alt="首页" width="49%">
-  <img src="docs/assets/admin.png" alt="管理后台" width="49%">
+
+**站内侧 · 管理后台**
+
+<img src="docs/assets/admin.jpg" alt="管理后台仪表盘" width="92%">
+
+<br><br>
+
+**读者侧 · 首页**
+
+<img src="docs/assets/home.jpg" alt="博客首页" width="34%">
+
 </div>
 
 ## 站点能力
